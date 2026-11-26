@@ -1,0 +1,257 @@
+<?xml version="1.0" encoding="utf-8"?><!--
+    * Copyright 2016 Luca Martino.
+    *
+    * Licensed under the Apache License, Version 2.0 (the "License");
+    * you may not use this file except in compliance with the License.
+    * You may obtain a copyFile of the License at
+    *
+    * http://www.apache.org/licenses/LICENSE-2.0
+    *
+    * Unless required by applicable law or agreed to in writing, software
+    * distributed under the License is distributed on an "AS IS" BASIS,
+    * WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+    * See the License for the specific language governing permissions and
+    * limitations under the License.
+    *-->
+
+<!-- Traduction française (RTranslator Live) -->
+<resources>
+    <string name="mic">micro</string>
+    <string name="btHeadset">casque BT</string>
+    <string name="exit">Quitter</string>
+    <string name="retry">Réessayer</string>
+    <string name="continue_without_tts">Continuer</string>
+    <string name="delete">Supprimer</string>
+    <string name="no_devices">aucun appareil</string>
+    <string name="available">disponible</string>
+    <string name="not_available">indisponible</string>
+    <string name="loading">chargement…</string>
+    <string name="forward">suivant</string>
+    <string name="conversation">Conversation</string>
+    <string name="connection">Connexion</string>
+    <string name="translate">Traduire</string>
+    <string name="fix">réparer</string>
+    <string name="automatic">Automatique</string>
+    <string name="chat">Discussion</string>
+    <string name="select_tts">Choisir la synthèse vocale</string>
+    <string name="unzipping">Décompression…</string>
+    <string name="testing_integrity">Vérification…</string>
+    <string name="paused">En pause : </string>
+    <string name="applying_settings">Application des nouveaux réglages…</string>
+    <string name="dictionary">Dictionnaire</string>
+    <string name="apply">Appliquer</string>
+    <string name="speech_recognition_model">Modèle de reconnaissance vocale</string>
+    <string name="translation_dictionaries">Dictionnaires de traduction</string>
+    <string name="performance">Performance</string>
+    <string name="quality">Qualité</string>
+    <string name="versatility">Polyvalence</string>
+    <string name="translation_model">Modèle de traduction</string>
+    <string name="system_and_other_apps">Système et autres applis</string>
+    <string name="ram">RAM</string>
+    <string name="cancel">Annuler</string>
+    <string name="continue_text">Continuer</string>
+    <string name="ok">OK</string>
+    <string name="translation_enhancements">Améliorations de la traduction</string>
+    <string name="no">Non</string>
+    <string name="yes">Oui</string>
+    <string name="general">Général</string>
+    <string name="edit">Modifier</string>
+    <string name="back">Retour</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Reprendre</string>
+    <string name="offline">Hors ligne</string>
+    <string name="reset">Réinitialiser</string>
+    <string name="options">Options</string>
+    <string name="from">de</string>
+    <string name="to">vers</string>
+    <string name="theme">Thème</string>
+    <string name="system_default">Thème du système</string>
+    <string name="light">Clair</string>
+    <string name="dark">Sombre</string>
+
+    <string name="description_button_tts_manual">Lecture manuelle des messages</string>
+    <string name="description_button_tts_auto">Lecture automatique des messages</string>
+    <string name="description_stop_search">Arrêter la recherche</string>
+    <string name="description_start_search">Lancer la recherche</string>
+    <string name="description_checkbox_privacy">Accepter la politique de confidentialité</string>
+    <string name="description_disconnect_peer">Déconnecter l’appareil</string>
+    <string name="description_chat_tab">Onglet Discussion</string>
+    <string name="description_connection_tab">Onglet Connexion</string>
+    <string name="description_switch_languages">Inverser les langues</string>
+    <string name="description_copy_input_text">Copier le texte saisi</string>
+    <string name="description_copy_translated_text">Copier la traduction</string>
+    <string name="description_clear_text">Effacer le texte</string>
+    <string name="description_text_fullscreen">Traduction en plein écran</string>
+    <string name="description_start_microphone">Activer le micro</string>
+    <string name="description_stop_microphone">Couper le micro</string>
+    <string name="description_close_text_mode">Fermer la saisie de texte</string>
+    <string name="description_send">Envoyer le message</string>
+    <string name="description_start_automatic_recognition">Lancer la reconnaissance automatique</string>
+    <string name="description_stop_automatic_recognition">Arrêter la reconnaissance automatique</string>
+    <string name="description_start_manual_recognition">Lancer la reconnaissance manuelle en %1$s</string>
+    <string name="description_stop_manual_recognition">Arrêter la reconnaissance manuelle en %1$s</string>
+    <string name="description_double_tap_fullscreen">Toucher deux fois pour afficher en plein écran</string>
+    <string name="description_message_fullscreen">Afficher le message en plein écran</string>
+    <string name="description_exit_fullscreen">Quitter le plein écran</string>
+    <string name="description_mode">Description du mode</string>
+    <string name="description_read_full">Lire la description complète</string>
+    <string name="description_start_download">Lancer le téléchargement</string>
+    <string name="description_delete_resource">Supprimer la ressource</string>
+    <string name="description_download_error">Erreur de téléchargement</string>
+    <string name="description_start_walkietalkie">Lancer le mode Talkie-walkie</string>
+    <string name="description_manage_mozilla_button">Gérer les langues du mode performance</string>
+
+    <string name="notification_channel_name">notification de fonctionnement en arrière-plan</string>
+
+    <string name="privacy_check_box">Je déclare avoir lu la <a href="https://github.com/niedev/RTranslator/blob/v2.00/privacy/Privacy_Policy_en.md">politique de confidentialité</a></string>
+
+    <string name="toast_working_background">RTranslator continuera de fonctionner en arrière-plan</string>
+    <string name="toast_download_completed">Téléchargement terminé</string>
+    <string name="toast_download_error">Le téléchargement a échoué, ouvrez RTranslator pour réessayer</string>
+    <string name="toast_missing_notification_permission">Pour que ce mode fonctionne bien en arrière-plan, autorisez les notifications</string>
+
+    <string name="dialog_confirm_delete">Confirmer l’annulation</string>
+    <string name="dialog_confirm_exit">Confirmer la sortie</string>
+    <string name="dialog_confirm_disconnection">Voulez-vous vraiment vous déconnecter de&#160;</string>
+    <string name="dialog_confirm_connection">Voulez-vous vraiment vous connecter à&#160;</string>
+    <string name="dialog_confirm_connection_request">Accepter la demande de connexion de&#160;</string>
+    <string name="dialog_select_personal_language">Choisir votre langue</string>
+    <string name="dialog_select_first_language">Choisir la première langue</string>
+    <string name="dialog_select_second_language">Choisir la deuxième langue</string>
+    <string name="dialog_insert_name">Saisissez votre nom</string>
+    <string name="dialog_confirm_apply_quit">Voulez-vous vraiment quitter sans appliquer les nouveaux réglages ?</string>
+    <string name="dialog_confirm_delete_resource">Voulez-vous vraiment supprimer cette ressource ?</string>
+    <string name="dialog_search_hint">Rechercher une langue…</string>
+    <string name="dialog_no_languages">Aucune langue trouvée</string>
+
+    <string name="menu_image_select_from_gallery">Choisir dans la galerie</string>
+    <string name="menu_image_remove">Retirer</string>
+
+    <string name="hint_edit_text_message">Écrire un message</string>
+    <string name="hint_user_name">Nom</string>
+    <string name="hint_text">Saisir du texte</string>
+
+    <string name="error_missing_location_permissions">Le mode Conversation ne peut pas fonctionner sans les autorisations de localisation et Bluetooth. Accordez-les dans les réglages, ou réinstallez l’application.</string>
+    <string name="error_missing_mic_permissions">Sans l’autorisation du micro, la reconnaissance vocale ne fonctionne pas. Accordez-la dans les réglages, ou réinstallez l’application.</string>
+    <string name="error_missing_mic_permissions_walkietalkie">Le mode Talkie-walkie ne peut pas fonctionner sans l’autorisation du micro. Accordez-la dans les réglages, ou réinstallez l’application.</string>
+    <string name="error_tts_toast">Synthèse vocale absente</string>
+    <string name="error_tts">L’initialisation de la synthèse vocale a échoué. Voulez-vous continuer sans synthèse vocale ?</string>
+    <string name="error_missing_tts">Cet appareil n’a pas le moteur de synthèse vocale Google. Installez-le pour pouvoir utiliser la synthèse vocale.</string>
+    <string name="error_missing_bluetooth_le">Le mode Conversation ne peut pas fonctionner, car cet appareil ne dispose pas du Bluetooth basse consommation.</string>
+    <string name="error_internet_lack_loading">Une connexion Internet est nécessaire pour démarrer RTranslator. Vérifiez votre connexion.</string>
+    <string name="error_internet_lack_accessing">Une connexion Internet est nécessaire pour cette opération. Vérifiez votre connexion.</string>
+    <string name="error_internet_lack_services">Impossible de traduire le message, vérifiez la connexion Internet</string>
+    <string name="error_internet_lack_loading_languages">Une connexion Internet est nécessaire pour afficher les langues. Vérifiez votre connexion et réessayez.</string>
+    <string name="error_connection_rejected">a refusé la demande de connexion</string>
+    <string name="error_connection">Erreur de connexion</string>
+    <string name="error_starting_search">Erreur au lancement de la recherche</string>
+    <string name="error_cannot_interact_connection">impossible d’agir sur les appareils pendant la connexion</string>
+    <string name="error_cannot_interact_disconnection">impossible d’agir sur les appareils pendant la déconnexion</string>
+    <string name="error_wait_initialization">Patientez pendant l’initialisation</string>
+    <string name="error_selecting_image">Erreur lors du choix de l’image, utilisez une autre galerie</string>
+    <string name="error_wait_download_end">Patientez jusqu’à la fin du téléchargement</string>
+    <string name="error_age_unchecked">Vous devez avoir au moins 14 ans pour utiliser l’application</string>
+    <string name="error_privacy_unchecked">Vous devez avoir lu la politique de confidentialité pour utiliser l’application</string>
+    <string name="error_missing_username">Saisissez un nom</string>
+    <string name="error_wrong_username">Le texte contient des caractères interdits. Seuls les caractères suivants sont autorisés : </string>
+    <string name="error_models_loading">Le chargement des modèles de traduction et de reconnaissance vocale a échoué : certains fichiers sont probablement corrompus. Redémarrez l’application. Si le problème persiste, appuyez sur « réparer » : seuls les fichiers corrompus seront retéléchargés.</string>
+    <string name="error_models_loading_short">Erreur au chargement du nouveau modèle</string>
+    <string name="error_download">Erreur de téléchargement. Vérifiez votre connexion Internet et réessayez :</string>
+    <string name="error_transfer">Erreur lors du transfert du fichier téléchargé vers la mémoire interne. Vérifiez que vous n’avez pas retiré de carte SD ou d’autre stockage externe, puis réessayez en gardant l’application ouverte :</string>
+    <string name="error_ram">Votre appareil a moins de 6 Go de RAM, or l’application en demande au moins 6 Go. Vous pouvez quand même l’essayer, mais elle risque fort de se fermer brutalement.</string>
+    <string name="error_storage">Espace de stockage insuffisant, le téléchargement risque d’échouer</string>
+    <string name="error_missing_mozilla">Vous avez choisi Mozilla comme modèle de traduction, mais aucune de ses langues n’est téléchargée. Téléchargez au moins une langue avant de choisir Mozilla.</string>
+    <string name="error_missing_hy">Vous avez choisi HY-MT comme modèle de traduction, mais il n’est pas encore téléchargé. Téléchargez-le avant de le choisir.</string>
+    <string name="error_missing_madlad">Vous avez choisi Madlad comme modèle de traduction, mais il n’est pas encore téléchargé. Téléchargez-le avant de le choisir.</string>
+    <string name="error_missing_mozilla_voice">Vous avez activé les modèles Mozilla pour les modes Talkie-walkie et Conversation, mais aucun modèle Mozilla n’est téléchargé. Téléchargez-les avant d’activer cette option.</string>
+    <string name="error_missing_tatoeba">Vous avez activé Tatoeba, mais il n’est pas encore téléchargé. Téléchargez Tatoeba avant de l’activer.</string>
+    <string name="error_missing_general">Ressource non téléchargée</string>
+    <string name="error_apply_unknown">Erreur inconnue, réessayez.</string>
+    <string name="error_delete_last_download">C’est le dernier modèle de traduction téléchargé : vous ne pouvez pas tous les supprimer. Téléchargez un autre modèle avant de supprimer celui-ci.</string>
+    <string name="error_bluetooth_off">Le mode Conversation ne peut pas fonctionner, car le Bluetooth est désactivé. Activez-le pour utiliser ce mode.</string>
+
+    <string name="title_image_selector">photo de profil</string>
+
+    <string name="home_walkietalkie_mode">Mode Talkie-walkie</string>
+    <string name="home_conversation_mode">Mode Conversation</string>
+    <string name="title_fragment_conversation">Conversation</string>
+    <string name="title_fragment_walkie_talkie">Talkie-walkie</string>
+    <string name="title_fragment_notice">Avertissement</string>
+    <string name="title_fragment_user_data">Vos informations</string>
+    <string name="title_fragment_download">Téléchargement des modèles</string>
+    <string name="title_mozilla_voice">Modèle performance pour les modes vocaux</string>
+    <string name="title_whisper_ram_reduction">Réduire la RAM de la reconnaissance vocale</string>
+
+    <string name="title_activity_settings">Réglages</string>
+    <string name="title_activity_credit">Gestion des API</string>
+
+    <string name="header_recents_peers">récents</string>
+    <string name="header_found_peers">trouvés</string>
+    <string name="header_connected_peers">connectés</string>
+
+    <string name="description_discovery">Cet écran recherche les autres appareils qui utilisent RTranslator et nous rend visibles pour eux,
+        afin d’établir une connexion et de commencer la conversation</string>
+    <string name="description_fragment_user_data">Votre nom sera visible par tous les appareils à proximité. Votre photo de profil ne s’affichera que sur les appareils avec lesquels vous avez déjà eu une conversation.</string>
+    <string name="description_fragment_download">RTranslator va maintenant télécharger les modèles de réseaux de neurones nécessaires à la traduction et à la reconnaissance vocale. Une fois terminé, vous pourrez utiliser l’application (même hors ligne).</string>
+    <string name="description_conversation">Le mode Conversation est la fonction principale de RTranslator : il traduit en temps réel une conversation entre plusieurs personnes. Pour un meilleur confort, branchez un casque Bluetooth au téléphone.
+        L’application continue aussi de fonctionner en arrière-plan et téléphone en veille (certains téléphones peuvent toutefois ralentir quand l’application tourne en arrière-plan).</string>
+    <string name="description_walkie_talkie">Le mode Talkie-walkie est la fonction secondaire de RTranslator : il ne traduit pas en temps réel, mais fonctionne avec un seul téléphone.
+        Il détecte automatiquement la langue parlée et la traduit dans l’autre langue. L’application continue de fonctionner en arrière-plan et téléphone en veille.</string>
+    <string name="description_notice">RTranslator utilise <a href="https://openai.com/index/whisper/">Whisper d’OpenAI</a> pour la reconnaissance vocale et <a href="https://ai.meta.com/research/no-language-left-behind/">NLLB de Meta</a> pour la traduction. Ces modèles demandent beaucoup de puissance et au moins 6 Go de RAM : utilisez un smartphone récent pour éviter les ralentissements ou les plantages. Pour en savoir plus sur RTranslator, consultez le projet GitHub de l’application <a href="https://github.com/niedev/RTranslator">ici</a>.</string>
+    <string name="description_download">Téléchargement de %1$s</string>
+    <string name="description_transfer">Transfert de %1$s vers la mémoire interne</string>
+    <string name="description_unzip">Décompression de %1$s</string>
+    <string name="description_integrity_check">Vérification de l’intégrité de %1$s</string>
+    <string name="description_tts">Pour parler, RTranslator utilise le moteur de synthèse vocale par défaut du système. Le moteur conseillé est <a href="https://play.google.com/store/apps/details?id=com.google.android.tts">Google TTS</a>, mais vous pouvez choisir celui que vous préférez avec le bouton ci-dessous.</string>
+    <string name="description_permission_notification">Les notifications servent uniquement à améliorer les tâches en arrière-plan, comme les téléchargements. Cette application n’envoie jamais de notifications publicitaires.</string>
+    <string name="description_permission_pairing">Pour utiliser le mode Conversation, autorisez RTranslator à utiliser le Bluetooth.</string>
+    <string name="description_permission_walkietalkie">Pour utiliser le mode Talkie-walkie, autorisez RTranslator à accéder au micro.</string>
+    <string name="description_permission_conversation">Pour traduire votre voix en mode Conversation, autorisez RTranslator à accéder au micro. Sans cette autorisation, le mode fonctionne quand même, mais vous pourrez seulement envoyer des messages écrits, ou recevoir et écouter les traductions.</string>
+    <string name="description_model_mozilla">Modèles légers d’une seule paire de langues, créés par Mozilla ; qualité proche de Google Traduction en 2024. \n\nModèle : Mozilla 16-60M fp32</string>
+    <string name="description_model_hy">Modèle intermédiaire créé par Tencent ; la meilleure qualité, supérieure à Google Traduction, comparable à Deepseek v3 et Gemini 3.0. \n\nModèle : HY-MT-1.5 1.8B int8</string>
+    <string name="description_model_madlad">Modèle lourd créé par Google ; qualité entre Mozilla et HY-MT, mais il prend en charge 400 langues. \n\nModèle : Madlad 3B int4</string>
+    <string name="description_mozilla_voice">Utiliser les modèles performance (Mozilla) dans les modes Talkie-walkie et Conversation, pour réduire le délai de traduction en temps réel, au prix d’une qualité moindre.</string>
+    <string name="description_whisper_ram_reduction">Réduit la RAM utilisée par le modèle Whisper de 900 Mo à 500 Mo, mais le ralentit de 24 %.</string>
+    <string name="description_tatoeba">Corpus Tatoeba, utilisé pour améliorer la traduction de certaines phrases</string>
+    <string name="description_dictionaries">Dictionnaires de traduction, utilisés pour améliorer la traduction des mots isolés.</string>
+
+    <string name="preference_header_language">Langue</string>
+    <string name="preference_header_output">Sortie</string>
+    <string name="preference_header_input">Entrée</string>
+    <string name="preference_header_advanced">Avancé</string>
+
+    <string name="preference_title_mic_sensitivity">Sensibilité du micro</string>
+    <string name="preference_title_languages_quality">Langues de faible qualité</string>
+    <string name="preference_title_show_original_transcription">Afficher aussi la transcription d’origine</string>
+    <string name="preference_title_support_tts_quality">Langues à synthèse vocale de faible qualité</string>
+    <string name="preference_title_language">Votre langue</string>
+    <string name="preference_title_tts">Synthèse vocale</string>
+    <string name="preference_title_speech_timeout">Délai de fin de parole</string>
+    <string name="preference_title_prev_voice_duration">Durée d’anticipation de la voix</string>
+    <string name="preference_title_beam_size">Recherche en faisceau (bêta)</string>
+    <string name="preference_title_models_manager">Gestion des modèles</string>
+
+    <string name="preference_description_mic_sensitivity">Choisissez le volume nécessaire pour déclencher et maintenir la reconnaissance vocale</string>
+    <string name="preference_description_languages_quality">Propose aussi les langues dont la traduction ou la reconnaissance vocale est de faible qualité</string>
+    <string name="preference_description_show_original_transcription_msg_preference">Affiche la transcription d’origine en plus de la traduction du message.</string>
+    <string name="preference_description_support_tts_quality">Propose aussi les langues dont la synthèse vocale est de faible qualité</string>
+    <string name="preference_description_tts">Réglages système de la synthèse vocale. Un changement de moteur ne sera pris en compte qu’après le redémarrage de l’application.</string>
+    <string name="preference_description_speech_timeout">Choisissez le délai après la fin de votre phrase avant l’envoi du texte transcrit</string>
+    <string name="preference_description_prev_voice_duration">Choisissez la durée d’enregistrement avant le début de la parole, incluse dans la reconnaissance vocale</string>
+    <string name="preference_description_beam_size">Taille du faisceau de l’algorithme de recherche : améliore la qualité de traduction au détriment de la vitesse (traduction de texte uniquement)</string>
+    <string name="preference_description_models_manager">Choisissez le modèle de traduction et gérez les autres options de traduction</string>
+
+    <string name="conversation_mode" >Conversation</string>
+    <string name="conversation_mode_running" >Mode Conversation en cours…</string>
+    <string name="walkietalkie_mode" >Talkie-walkie</string>
+    <string name="walkietalkie_mode_running" >Mode Talkie-walkie en cours…</string>
+
+    <string name="models_available">Disponibles</string>
+    <string name="models_installed">Installés</string>
+    <string name="description_open_text_mode">Ouvrir la saisie de texte</string>
+    <string name="downloads_preparing">Préparation des téléchargements…</string>
+    <string name="downloads_active">%1$d téléchargements en cours</string>
+    <string name="downloads_average_progress">Progression moyenne : %1$d %%</string>
+    <string name="error_bluetooth_restart">Erreur Bluetooth, redémarrez l’application</string>
+
+</resources>

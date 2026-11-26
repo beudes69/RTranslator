@@ -118,7 +118,7 @@ public class DownloaderService extends Service {
                     .setOngoing(true)
                     .setPriority(NotificationCompat.PRIORITY_HIGH);
 
-            summaryBuilder.setContentTitle("Preparing downloads...")
+            summaryBuilder.setContentTitle(getString(R.string.downloads_preparing))
                     .setProgress(100, 0, true); // Indeterminate before first update
 
             startForeground(SUMMARY_ID, summaryBuilder.build());
@@ -322,8 +322,8 @@ public class DownloaderService extends Service {
         }
         int averageProgress = totalProgress / downloaders.size();
 
-        String summaryTitle = downloaders.size() + " active downloads";
-        String summaryText = "Average progress: " + averageProgress + "%";
+        String summaryTitle = getString(R.string.downloads_active, downloaders.size());
+        String summaryText = getString(R.string.downloads_average_progress, averageProgress);
 
         long currentTime = System.currentTimeMillis();
 

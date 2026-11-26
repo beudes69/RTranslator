@@ -249,4 +249,13 @@
     <string name="walkietalkie_mode" >WalkieTalkie</string>
     <string name="walkietalkie_mode_running" >WalkieTalkie mode is running...</string>
 
+    <!-- RTranslator Live: strings that were hard-coded in layouts and code -->
+    <string name="models_available">Available</string>
+    <string name="models_installed">Installed</string>
+    <string name="description_open_text_mode">Open text input mode</string>
+    <string name="downloads_preparing">Preparing downloads…</string>
+    <string name="downloads_active">%1$d active downloads</string>
+    <string name="downloads_average_progress">Average progress: %1$d%%</string>
+    <string name="error_bluetooth_restart">Error with Bluetooth, please restart the app</string>
+
 </resources>
