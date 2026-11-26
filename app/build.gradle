@@ -29,6 +29,10 @@ android {
     ndkVersion "28.0.12674087"
     defaultConfig {
         applicationId "nie.translator.rtranslator"
+        applicationIdSuffix ".live"   // RTranslator Live: installable next to the official app
+        ndk {
+            abiFilters 'arm64-v8a'   // native code is only built for arm64-v8a
+        }
         targetSdkVersion 36   //32
         compileSdk 36
         versionName '3.0.0-beta2'
